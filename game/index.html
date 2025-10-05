@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texas Gun Range</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="nameScreen">
+        <div class="cactus-left">🌵</div>
+        <div class="cactus-right">🌵</div>
+        <div class="sun">☀️</div>
+        <div class="tumbleweed">🌾</div>
+        <div class="star-left">⭐</div>
+        <div class="star-right">⭐</div>
+        <div class="cowboy-hat">🤠</div>
+
+        <h1>TEXAS GUN RANGE</h1>
+        <input type="text" id="playerName" placeholder="Enter your name" maxlength="20" onkeypress="if(event.key === 'Enter') game.startGame()">
+        <button onclick="game.startGame()">START SHOOTING</button>
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <canvas id="weaponCursor" width="300" height="300"></canvas>
+
+    <div id="bulletsDisplay">
+        <div class="bullet"></div>
+        <div class="bullet"></div>
+        <div class="bullet"></div>
+        <div class="bullet"></div>
+        <div class="bullet"></div>
+        <div class="bullet"></div>
+        <div class="bullet"></div>
+        <div class="bullet"></div>
+        <div class="bullet"></div>
+        <div class="bullet"></div>
+    </div>
+
+    <div id="ui">
+        <div id="playerInfo"></div>
+        <div id="score">Score: 0</div>
+        <div id="hits">Hits: 0</div>
+    </div>
+
+    <div id="reloadMsg">RELOADING...</div>
+
+    <div id="roundInfo">
+        <div>Round: <span id="currentRound">1</span></div>
+        <div>Targets: <span id="targetsLeft">10</span>/10</div>
+    </div>
+
+    <div id="goalInfo">
+        Goal: <span id="goalScore">0</span> pts
+    </div>
+
+    <div id="gameOver">
+        <h2>GAME OVER!</h2>
+        <p id="finalRound"></p>
+        <p id="finalScore"></p>
+        <button onclick="location.reload()">PLAY AGAIN</button>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <script src="game.js"></script>
+</body>
+</html>
